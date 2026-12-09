@@ -1,0 +1,21 @@
+schema: dtechorg.echo-kythera.repo-binding/v1
+organization: dtechorg
+repository: wxt
+enterprise_plane: dte-gateway
+repository_class: upstream_fork
+coordinator_hub: dtechorg/dtechorg-app
+gear_signature: "3-12-36-252+1"
+division_id: div2-subsystem
+glocal_scale: glocal
+ksm_phase: 8
+ksm_step: create
+ksm_barrier: B8_CANDIDATE_PACKAGE
+ksm_serial_owner: integration-director
+cog253_category_id: cat08
+cog253_sequence_ids: [seq24, seq25]
+orchestrated_pattern_count: 20
+individual_capstone_id: cog253
+individuation_digest: sha256:ca81e7a08955451dc30fc050ba69585b88fdc6555b237160ec5d23b455b26722
+authority: none
+effect_ceiling: read_only
+recurrence: external_scheduler_with_fresh_b1_only
